@@ -4,7 +4,7 @@ Tədbirlərə qeydiyyat üçün sadə REST API. Tədbir yaratmaq, iştirakçın�
 
 ## Texnologiyalar
 
-- Java 21+
+- Java 25+
 - Spring Boot 4 (Web, Data JPA, Validation)
 - PostgreSQL 16
 - Docker Compose
